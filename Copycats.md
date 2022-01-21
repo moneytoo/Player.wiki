@@ -10,6 +10,7 @@ com.mee.player // No longer available
 com.avrapps.video.player
 com.msc.videobuddy // Description
 com.fire.android.player // Paid
+com.chatur.chaturplayer
 ```
 
 # Other
