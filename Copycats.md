@@ -11,6 +11,7 @@ com.avrapps.video.player
 com.msc.videobuddy // Description
 com.fire.android.player // Paid
 com.chatur.chaturplayer
+com.Pixelsdevelopments.play
 ```
 
 # Other
